@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventEase - Event Booking</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2>Event<span>Ease</span></h2>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#events">Events</a>
+            <a href="#booking">Booking</a>
+            <a href="#faq">FAQ</a>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <p>DISCOVER AMAZING EXPERIENCES</p>
+        <h1>Find Your Next<br>Unforgettable Event</h1>
+        <p>Book tickets for the best music, technology and gaming events.</p>
+        <a href="#events" class="hero-btn">Explore Events</a>
+    </section>
+</header>
+
+<main>
+
+<section class="events-section" id="events">
+    <h2>Upcoming Events</h2>
+    <p class="subtitle">Choose your favorite event and book your tickets.</p>
+
+    <input type="text" id="search" placeholder="Search events...">
+
+    <div class="tabs">
+        <button class="active" data-category="all">All</button>
+        <button data-category="concerts">Concerts</button>
+        <button data-category="tech">Tech Workshops</button>
+        <button data-category="gaming">Gaming</button>
+    </div>
+
+    <div class="event-container">
+
+        <div class="event-card" data-category="concerts">
+            <img src="https://plus.unsplash.com/premium_photo-1661299213170-6ca8f722f906?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D">
+            <div class="card-content">
+                <span class="tag">Concerts</span>
+                <h3>Live Music Night</h3>
+                <p>December 25, 2026</p>
+                <h3 class="price">Rs. 2500</h3>
+
+                <button class="details-btn">View Details</button>
+                <div class="details">
+                    <p>Enjoy an amazing live music experience with talented artists.</p>
+                </div>
+
+                <button class="book-btn" data-name="Live Music Night" data-price="2500">Book Now</button>
+            </div>
+        </div>
+
+        <div class="event-card" data-category="tech">
+            <img src="https://plus.unsplash.com/premium_photo-1683121716061-3faddf4dc504?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D">
+            <div class="card-content">
+                <span class="tag">Technology</span>
+                <h3>Web Development</h3>
+                <p>December 27, 2026</p>
+                <h3 class="price">Rs. 1500</h3>
+
+                <button class="details-btn">View Details</button>
+                <div class="details">
+                    <p>Learn modern web development and frontend technologies.</p>
+                </div>
+
+                <button class="book-btn" data-name="Web Development" data-price="1500">Book Now</button>
+            </div>
+        </div>
+
+        <div class="event-card" data-category="gaming">
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D">
+            <div class="card-content">
+                <span class="tag">Gaming</span>
+                <h3>Gaming Championship</h3>
+                <p>December 29, 2026</p>
+                <h3 class="price">Rs. 3000</h3>
+
+                <button class="details-btn">View Details</button>
+                <div class="details">
+                    <p>Experience an exciting gaming competition.</p>
+                </div>
+
+                <button class="book-btn" data-name="Gaming Championship" data-price="3000">Book Now</button>
+            </div>
+        </div>
+
+        <div class="event-card" data-category="concerts">
+            <img src="https://plus.unsplash.com/premium_photo-1663046050988-1b873a56dced?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D">
+            <div class="card-content">
+                <span class="tag">Concerts</span>
+                <h3>Rock Music Festival</h3>
+                <p>January 05, 2027</p>
+                <h3 class="price">Rs. 3500</h3>
+
+                <button class="details-btn">View Details</button>
+                <div class="details">
+                    <p>Enjoy a wonderful rock music festival.</p>
+                </div>
+
+                <button class="book-btn" data-name="Rock Music Festival" data-price="3500">Book Now</button>
+            </div>
+        </div>
+
+        
+        <div class="event-card" data-category="tech">
+            <img src="https://plus.unsplash.com/premium_photo-1683121710572-7723bd2e235d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D">
+            <div class="card-content">
+                <span class="tag">Technology</span>
+                <h3>AI Workshop</h3>
+                <p>January 10, 2027</p>
+                <h3 class="price">Rs. 2000</h3>
+
+                <button class="details-btn">View Details</button>
+                <div class="details">
+                    <p>Discover artificial intelligence and its applications.</p>
+                </div>
+
+                <button class="book-btn" data-name="AI Workshop" data-price="2000">Book Now</button>
+            </div>
+        </div>
+
+        <div class="event-card" data-category="gaming">
+            <img src="https://plus.unsplash.com/premium_photo-1661540865559-56bc639e539e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D">
+            <div class="card-content">
+                <span class="tag">Gaming</span>
+                <h3>Esports Tournament</h3>
+                <p>January 15, 2027</p>
+                <h3 class="price">Rs. 1800</h3>
+
+                <button class="details-btn">View Details</button>
+                <div class="details">
+                    <p>Join an exciting esports tournament.</p>
+                </div>
+
+                <button class="book-btn" data-name="Esports Tournament" data-price="1800">Book Now</button>
+            </div>
+        </div>
+
+    </div>
+
+    <p id="noEvents">No events found!</p>
+</section>
+
+
+<section class="booking-section" id="booking">
+
+    <h2>Book Your Tickets</h2>
+
+    <div class="booking-card">
+
+        <h3>Booking Summary</h3>
+
+        <p>Event Name: <strong id="eventName">Select an Event</strong></p>
+
+        <p>Ticket Price: Rs. <strong id="ticketPrice">0</strong></p>
+
+        <div class="quantity">
+            <button id="minus">-</button>
+            <span id="quantity">1</span>
+            <button id="plus">+</button>
+        </div>
+
+        <p>Subtotal: Rs. <strong id="subtotal">0</strong></p>
+
+        <div class="promo">
+            <input type="text" id="promo" placeholder="Enter Promo Code">
+            <button id="apply">Apply</button>
+        </div>
+
+        <p id="promoMessage"></p>
+
+        <h3>Total Payable: Rs. <span id="total">0</span></h3>
+
+        <input type="text" id="username" placeholder="Enter Your Name">
+        <input type="email" id="email" placeholder="Enter Your Email">
+
+        <button id="confirm">Confirm Booking</button>
+
+        <div id="success">
+            Booking Confirmed Successfully!
+        </div>
+
+    </div>
+</section>
+
+
+<section class="faq-section" id="faq">
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+        <h3 class="question">How can I book an event?</h3>
+        <p class="answer">Select your favorite event, choose tickets and confirm your booking.</p>
+    </div>
+
+    <div class="faq-item">
+        <h3 class="question">Can I get a discount?</h3>
+        <p class="answer">Yes! Use APTECH20 to get a 20% discount.</p>
+    </div>
+
+    <div class="faq-item">
+        <h3 class="question">Can I book multiple tickets?</h3>
+        <p class="answer">Yes, you can increase or decrease ticket quantity.</p>
+    </div>
+
+    <div class="faq-item">
+        <h3 class="question">How can I contact support?</h3>
+        <p class="answer">You can contact our event support team for assistance.</p>
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+    <h2>Event<span>Ease</span></h2>
+    <p>© 2026 EventEase. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
